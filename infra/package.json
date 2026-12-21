@@ -9,10 +9,10 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "aws-cdk": "^2.1144.0",
-    "aws-cdk-lib": "^2.272.0",
+    "aws-cdk": "^2.1151.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.4.0",
     "esbuild": "^0.28.2",
-    "tsx": "^4.19.0"
+    "tsx": "^4.23.16"
   }
 }
